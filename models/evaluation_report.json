@@ -1,0 +1,287 @@
+{
+  "retrieval_comparison": [
+    {
+      "retrieval_mode": "lexical",
+      "precision_at_1": 0.8667,
+      "precision_at_3": 0.8444,
+      "recall_at_3": 1.0,
+      "mrr": 0.9333,
+      "avg_latency_ms": 15.35
+    },
+    {
+      "retrieval_mode": "dense",
+      "precision_at_1": 1.0,
+      "precision_at_3": 0.8444,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "avg_latency_ms": 36.31
+    },
+    {
+      "retrieval_mode": "hybrid",
+      "precision_at_1": 1.0,
+      "precision_at_3": 0.9111,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "avg_latency_ms": 33.82
+    }
+  ],
+  "e2e_evaluation": {
+    "ood_total": 12,
+    "ood_passed": 12,
+    "ood_rejection_rate": 1.0,
+    "ood_cases": [
+      {
+        "query": "siapa presiden indonesia sekarang",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.34
+      },
+      {
+        "query": "kenapa prabowo jadi presiden",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.23
+      },
+      {
+        "query": "tuliskan script python untuk web scraping",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.37
+      },
+      {
+        "query": "berapa hasil integral x kuadrat dx",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.27
+      },
+      {
+        "query": "bagaimana cara memperbaiki error javascript react",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.28
+      },
+      {
+        "query": "berapa kurs dolar terhadap rupiah hari ini",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.27
+      },
+      {
+        "query": "kapan jadwal pertandingan timnas indonesia berikutnya",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 1.0
+      },
+      {
+        "query": "siapa penemu lampu pijar di dunia",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.32
+      },
+      {
+        "query": "bagaimana resep membuat rendang padang asli",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.35
+      },
+      {
+        "query": "apakah besok akan turun hujan di jakarta",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.31
+      },
+      {
+        "query": "berapa harga bitcoin hari ini",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.2
+      },
+      {
+        "query": "apa ibu kota negara jepang",
+        "status": "out_of_domain",
+        "intent": "out_of_domain",
+        "passed": true,
+        "answer_preview": "Mohon maaf, saya adalah asisten virtual Kedai Kopi Starbud Samarinda. Saya hanya dapat membantu menjawab pertanyaan sepu",
+        "latency_ms": 0.15
+      }
+    ],
+    "business_total": 13,
+    "business_passed": 13,
+    "business_pass_rate": 1.0,
+    "business_cases": [
+      {
+        "query": "halo",
+        "status": "success",
+        "route": "deterministic",
+        "intent": "sapaan_bantuan",
+        "generation_mode": "deterministic_kb",
+        "validation_reason": "deterministic_canonical",
+        "passed": true,
+        "answer": "Halo! Selamat datang di Kedai Kopi Starbud Samarinda. Mau tanya soal menu, harga, lokasi, fasilitas, atau layanan apa hari ini?",
+        "latency_ms": 0.01
+      },
+      {
+        "query": "p",
+        "status": "success",
+        "route": "deterministic",
+        "intent": "sapaan_bantuan",
+        "generation_mode": "deterministic_kb",
+        "validation_reason": "deterministic_canonical",
+        "passed": true,
+        "answer": "Halo! Selamat datang di Kedai Kopi Starbud. Ada yang bisa saya bantu seputar menu, harga, alamat, jam buka, fasilitas, promo, atau pemesanan?",
+        "latency_ms": 0.01
+      },
+      {
+        "query": "lokasi",
+        "status": "success",
+        "route": "deterministic",
+        "intent": "informasi_bisnis",
+        "generation_mode": "deterministic_kb",
+        "validation_reason": "deterministic_canonical",
+        "passed": true,
+        "answer": "Kedai Kopi Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+        "latency_ms": 0.01
+      },
+      {
+        "query": "alamat starbud dimana ya",
+        "status": "success",
+        "route": "rag_informasi_bisnis",
+        "intent": "informasi_bisnis",
+        "generation_mode": "local_llm_rag (Qwen/Qwen2.5-1.5B-Instruct)",
+        "validation_reason": "grounded_ok",
+        "passed": true,
+        "answer": "Alamat lengkap Starbud adalah Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242.",
+        "latency_ms": 2732.06
+      },
+      {
+        "query": "wifi",
+        "status": "success",
+        "route": "deterministic",
+        "intent": "informasi_bisnis",
+        "generation_mode": "deterministic_kb",
+        "validation_reason": "deterministic_canonical",
+        "passed": true,
+        "answer": "Ya, Starbud menyediakan Free Wi-Fi gratis, colokan listrik (stopkontak), toilet bersih, dan parkiran luas sehingga nyaman untuk nongkrong maupun kerja (WFC).",
+        "latency_ms": 0.03
+      },
+      {
+        "query": "apakah ada free wifi dan colokan",
+        "status": "success",
+        "route": "rag_informasi_bisnis",
+        "intent": "informasi_bisnis",
+        "generation_mode": "local_llm_rag (Qwen/Qwen2.5-1.5B-Instruct)",
+        "validation_reason": "grounded_ok",
+        "passed": true,
+        "answer": "Ya, Starbud menyediakan fasilitas Free Wi-Fi gratis dan colokan listrik.",
+        "latency_ms": 1092.13
+      },
+      {
+        "query": "promo",
+        "status": "success",
+        "route": "deterministic",
+        "intent": "pemesanan_layanan",
+        "generation_mode": "deterministic_kb",
+        "validation_reason": "deterministic_canonical",
+        "passed": true,
+        "answer": "Starbud memiliki promo diskon 10% pada periode atau transaksi tertentu. Untuk syarat dan ketentuan yang berlaku, silakan konfirmasi langsung di kedai.",
+        "latency_ms": 0.02
+      },
+      {
+        "query": "ada diskon berapa?",
+        "status": "success",
+        "route": "rag_pemesanan_layanan",
+        "intent": "pemesanan_layanan",
+        "generation_mode": "local_llm_rag (Qwen/Qwen2.5-1.5B-Instruct)",
+        "validation_reason": "grounded_ok",
+        "passed": true,
+        "answer": "Tersedia diskon 10% pada periode atau transaksi tertentu di Kedai Kopi Starbud. Untuk syarat dan ketentuan berlaku, silakan konfirmasi langsung di kedai Starbud.",
+        "latency_ms": 2282.54
+      },
+      {
+        "query": "bisa bayar pakai qris dan debit?",
+        "status": "success",
+        "route": "rag_pemesanan_layanan",
+        "intent": "pemesanan_layanan",
+        "generation_mode": "local_llm_rag (Qwen/Qwen2.5-1.5B-Instruct)",
+        "validation_reason": "grounded_ok",
+        "passed": true,
+        "answer": "Ya, Starbud menerima pembayaran dengan QRIS dan Debit. Selain itu, juga menerima pembayaran melalui Transfer dan Tunai.",
+        "latency_ms": 1576.43
+      },
+      {
+        "query": "bisa pesan antar?",
+        "status": "success",
+        "route": "rag_pemesanan_layanan",
+        "intent": "pemesanan_layanan",
+        "generation_mode": "local_llm_rag (Qwen/Qwen2.5-1.5B-Instruct)",
+        "validation_reason": "grounded_ok",
+        "passed": true,
+        "answer": "Ya, Starbud melayani pesan antar (delivery), selain dine-in dan takeaway.",
+        "latency_ms": 1031.31
+      },
+      {
+        "query": "pempek ada nggak dan harganya berapa?",
+        "status": "success",
+        "route": "rag_produk_menu",
+        "intent": "produk_menu",
+        "generation_mode": "local_llm_rag (Qwen/Qwen2.5-1.5B-Instruct)",
+        "validation_reason": "grounded_ok",
+        "passed": true,
+        "answer": "Ya, Pempek tersedia di menu Makanan Starbud dengan varian Pempek (Tidak Berlaku) seharga Rp25.000.",
+        "latency_ms": 1782.75
+      },
+      {
+        "query": "almat starbudd dmn brp jam buka",
+        "status": "success",
+        "route": "rag_informasi_bisnis",
+        "intent": "informasi_bisnis",
+        "generation_mode": "local_llm_rag (Qwen/Qwen2.5-1.5B-Instruct)",
+        "validation_reason": "grounded_ok",
+        "passed": true,
+        "answer": "Starbud buka pukul 06.00 WITA hingga 17.00 WITA.",
+        "latency_ms": 1264.39
+      },
+      {
+        "query": "kopi susu yang saya pesan terlalu manis dan kurang panas",
+        "status": "success",
+        "route": "complaint_escalation",
+        "intent": "keluhan",
+        "generation_mode": "complaint_handler",
+        "validation_reason": "complaint_escalation",
+        "passed": true,
+        "answer": "Mohon maaf atas ketidaksesuaian rasa pesananmu. Silakan sampaikan langsung ke staf di kedai agar bisa dibantu penyesuaiannya, dan masukan ini kami catat untuk pemilik Starbud.",
+        "latency_ms": 60.26
+      }
+    ],
+    "llm_resources": {
+      "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+      "device": "cuda",
+      "loaded": true,
+      "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "vram_allocated_mb": 3096.87,
+      "vram_reserved_mb": 3477.08
+    }
+  }
+}

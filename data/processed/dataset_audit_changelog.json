@@ -1,0 +1,1004 @@
+{
+  "source_file": "Dataset_Chatbot_Starbud_Final_v2.xlsx",
+  "total_rows_final": 1321,
+  "updated_rows_count": 71,
+  "added_rows_count": 61,
+  "removed_exact_duplicates": 0,
+  "changes": [
+    {
+      "id": 7,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Tidak hanya kopi. Starbud juga menyediakan teh, jeruk, Milo, serta makanan seperti roti bakar, pisang goreng, singkong goreng, siomay, dan tahu bakso.",
+      "new": "Tidak hanya kopi, Starbud juga menyediakan teh, jeruk, Milo, serta pilihan makanan. Menu makanan Starbud terdiri dari 10 varian (9 jenis makanan): Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus (Rp20.000), Siomay Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan daftar makanan termasuk Pempek sesuai Katalog_Menu_Starbud"
+    },
+    {
+      "id": 15,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Ada. Menu makanannya terdiri dari Roti Bakar Srikaya, Roti Telur, Telur ½ Matang, Siomay (Rebus/Goreng), Pisang Goreng, Pisang Keju, Tahu Bakso, dan Singkong Goreng.",
+      "new": "Tidak hanya kopi, Starbud juga menyediakan teh, jeruk, Milo, serta pilihan makanan. Menu makanan Starbud terdiri dari 10 varian (9 jenis makanan): Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus (Rp20.000), Siomay Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan daftar makanan termasuk Pempek sesuai Katalog_Menu_Starbud"
+    },
+    {
+      "id": 20,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Ada 21 menu utama yang tercantum dalam 5 kategori, terdiri dari 5 kopi, 4 teh, 2 Milo, 2 jeruk, dan 8 makanan (beberapa menu memiliki pilihan panas/dingin, ukuran kecil/besar, atau jumlah telur).",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 23,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 29,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 30,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 46,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 48,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Untuk menemukan Starbud di Google Maps, gunakan alamat resmi: Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga).",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 51,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 58,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 59,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 61,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 63,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga. Untuk titik lokasi atau petunjuk arah yang tepat, silakan cek kanal resmi Starbud.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 88,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi gula. Silakan tanyakan langsung kepada pihak Starbud.",
+      "new": "Bisa. Starbud menyediakan opsi catatan pesanan termasuk Tanpa gula, Gula dipisah, dan Kurang manis yang dapat disampaikan saat memesan.",
+      "reason": "Sinkronisasi opsi catatan pesanan Tanpa gula dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 163,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Teh Panas Kecil, Teh Panas Besar, atau Teh Susu ukuran Kecil dan Besar bisa jadi pertimbangan. Keterangan suhu Teh Susu ukuran Kecil dan Besar sebaiknya dikonfirmasi langsung.",
+      "new": "Saat hujan, pilihan minuman hangat yang tersedia adalah Teh Panas (Kecil Rp10.000 / Besar Rp12.000) dan Teh Susu Panas/Hangat (Kecil Rp17.000 / Besar Rp19.000).",
+      "reason": "Sinkronisasi varian suhu Teh Susu dari Katalog_Menu_Starbud"
+    },
+    {
+      "id": 178,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Hal itu tidak tercantum. Silakan tanyakan langsung kepada pihak Starbud.",
+      "new": "Bisa. Kamu dapat memesan teh dengan catatan pesanan 'Tanpa gula' atau 'Gula dipisah' saat melakukan pemesanan di Starbud.",
+      "reason": "Sinkronisasi opsi catatan pesanan Tanpa gula"
+    },
+    {
+      "id": 248,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Pempek tidak tercantum di daftar menu Starbud. Untuk pilihan makanan gurih atau camilan, tersedia Siomay (Rebus/Goreng), Tahu Bakso, dan Singkong Goreng.",
+      "new": "Ya, Pempek tersedia di katalog resmi Starbud dalam kategori Makanan dengan varian Standar seharga Rp25.000.",
+      "reason": "Sinkronisasi ketersediaan Pempek (P032) dari Katalog_Menu_Starbud"
+    },
+    {
+      "id": 262,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Pempek tidak tercantum dalam daftar menu Starbud. Menu makanan yang tersedia antara lain Siomay (Rebus/Goreng), Tahu Bakso, dan Singkong Goreng.",
+      "new": "Ya, Pempek tersedia di katalog resmi Starbud dalam kategori Makanan dengan varian Standar seharga Rp25.000.",
+      "reason": "Sinkronisasi ketersediaan Pempek (P032) dari Katalog_Menu_Starbud"
+    },
+    {
+      "id": 270,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Pempek tidak tersedia di daftar menu Starbud. Jika memesan Singkong Goreng (sudah termasuk sambal) atau menu lain, permintaan khusus bisa disampaikan langsung kepada staf Starbud.",
+      "new": "Pempek tersedia di Starbud seharga Rp25.000. Untuk permintaan khusus penyajian (seperti penyesuaian sambal atau cuko), silakan sampaikan langsung kepada staf Starbud saat memesan.",
+      "reason": "Sinkronisasi Pempek (P032) & opsi catatan pesanan"
+    },
+    {
+      "id": 275,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Di daftar menu Starbud yang tersedia adalah Siomay (pilihan Rebus atau Goreng), sedangkan Pempek tidak tercantum.",
+      "new": "Keduanya tersedia di menu Makanan Starbud: Siomay (Rebus atau Goreng) seharga Rp20.000 dan Pempek seharga Rp25.000.",
+      "reason": "Sinkronisasi Pempek (P032) dan Siomay (P027-P028)"
+    },
+    {
+      "id": 279,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Menu makanan ada 8 jenis, sedangkan minuman ada 13 menu utama (5 kopi, 4 teh, 2 Milo, dan 2 jeruk), totalnya 21 menu.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 282,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Daftar menu Starbud terdiri dari 21 menu utama dalam 5 kategori. Kopi (5): Kopi Hitam Original (Panas/Dingin; Kecil/Besar), Kopi Susu (Panas/Dingin; Kecil/Besar), Kopi Es, Kopi Susu Es, dan Kopi Telur (1, 2, atau 3 Telur). Teh (4): Teh (Panas/Dingin; Kecil/Besar), Teh Susu (Panas/Dingin; Kecil/Besar), Es Lemon Tea, dan Ci Wa Cing. Milo (2): Milo (Panas/Dingin; Kecil/Besar) dan Es Melon You C. Jeruk (2): Es Jeruk dan Jeruk Hangat. Makanan (8): Roti Bakar Srikaya, Roti Telur, Telur ½ Matang, Siomay (Rebus/Goreng), Pisang Goreng, Pisang Keju, Tahu Bakso, dan Singkong Goreng.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 283,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Total ada 21 menu utama di Starbud: 5 kopi, 4 teh, 2 Milo, 2 jeruk, dan 8 makanan.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 336,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Daftar menu utama Starbud saat ini berjumlah 21 menu (13 minuman dan 8 makanan). Jika ada pembaruan menu, informasinya akan mengikuti data terbaru dari pihak Starbud.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 473,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Daftar menu utama yang tercatat saat ini terdiri dari 21 menu (sesuai poster menu Starbud ditambah Singkong Goreng). Informasi menu terbaru dapat dikonfirmasi langsung ke kedai.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 538,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Fitur reservasi meja belum tercatat tersedia. Silakan hubungi pihak Starbud secara langsung.",
+      "new": "Starbud menerima reservasi, namun chatbot ini belum dapat memproses booking meja secara otomatis. Silakan lakukan reservasi langsung kepada pihak Starbud.",
+      "reason": "Menyelaraskan kebijakan reservasi dan keterbatasan chatbot"
+    },
+    {
+      "id": 539,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi layanan pesan antar belum tersedia. Silakan konfirmasi langsung kepada pihak Starbud.",
+      "new": "Ya, Starbud melayani pesan antar (delivery), selain makan di tempat (dine-in) dan bawa pulang (takeaway).",
+      "reason": "Sinkronisasi layanan pesan antar dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 540,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi layanan take-away belum tercatat. Silakan tanyakan langsung kepada pihak Starbud.",
+      "new": "Bisa. Starbud melayani pesanan untuk dibawa pulang (takeaway / dibungkus) maupun makan di tempat (dine-in) dan pesan antar.",
+      "reason": "Sinkronisasi layanan takeaway/dibungkus dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 597,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan kopi, teh, dan air mineral kemasan. Menu lain yang tercatat juga mencakup jeruk dan Milo; ketersediaan harian dapat dikonfirmasi langsung.",
+      "new": "Starbud menyediakan 23 varian minuman dalam 4 kategori: Kopi, Teh, Milo, dan Jeruk (harga Rp10.000-Rp36.000). Air mineral kemasan tidak tercantum dalam katalog menu resmi.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di Katalog_Menu_Starbud"
+    },
+    {
+      "id": 598,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan kopi, teh, dan air mineral kemasan. Menu lain yang tercatat juga mencakup jeruk dan Milo; ketersediaan harian dapat dikonfirmasi langsung.",
+      "new": "Starbud menyediakan 23 varian minuman dalam 4 kategori: Kopi, Teh, Milo, dan Jeruk (harga Rp10.000-Rp36.000). Air mineral kemasan tidak tercantum dalam katalog menu resmi.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di Katalog_Menu_Starbud"
+    },
+    {
+      "id": 599,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan kopi, teh, dan air mineral kemasan. Menu lain yang tercatat juga mencakup jeruk dan Milo; ketersediaan harian dapat dikonfirmasi langsung.",
+      "new": "Starbud menyediakan 23 varian minuman dalam 4 kategori: Kopi, Teh, Milo, dan Jeruk (harga Rp10.000-Rp36.000). Air mineral kemasan tidak tercantum dalam katalog menu resmi.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di Katalog_Menu_Starbud"
+    },
+    {
+      "id": 600,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan kopi, teh, dan air mineral kemasan. Menu lain yang tercatat juga mencakup jeruk dan Milo; ketersediaan harian dapat dikonfirmasi langsung.",
+      "new": "Starbud menyediakan 23 varian minuman dalam 4 kategori: Kopi, Teh, Milo, dan Jeruk (harga Rp10.000-Rp36.000). Air mineral kemasan tidak tercantum dalam katalog menu resmi.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di Katalog_Menu_Starbud"
+    },
+    {
+      "id": 629,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan air mineral kemasan. Harga dan merek belum dikonfirmasi.",
+      "new": "Air mineral kemasan tidak tercantum dalam katalog menu resmi Starbud (33 varian produk). Untuk ketersediaan di luar daftar menu resmi, silakan tanyakan langsung kepada staf di kedai.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di katalog resmi"
+    },
+    {
+      "id": 630,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan air mineral kemasan. Harga dan merek belum dikonfirmasi.",
+      "new": "Air mineral kemasan tidak tercantum dalam katalog menu resmi Starbud (33 varian produk). Untuk ketersediaan di luar daftar menu resmi, silakan tanyakan langsung kepada staf di kedai.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di katalog resmi"
+    },
+    {
+      "id": 631,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan air mineral kemasan. Harga dan merek belum dikonfirmasi.",
+      "new": "Air mineral kemasan tidak tercantum dalam katalog menu resmi Starbud (33 varian produk). Untuk ketersediaan di luar daftar menu resmi, silakan tanyakan langsung kepada staf di kedai.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di katalog resmi"
+    },
+    {
+      "id": 632,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud menyediakan air mineral kemasan. Harga dan merek belum dikonfirmasi.",
+      "new": "Air mineral kemasan tidak tercantum dalam katalog menu resmi Starbud (33 varian produk). Untuk ketersediaan di luar daftar menu resmi, silakan tanyakan langsung kepada staf di kedai.",
+      "reason": "Menghapus klaim air mineral kemasan yang tidak ada di katalog resmi"
+    },
+    {
+      "id": 633,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Daftar menu Starbud terdiri dari 21 menu utama dalam 5 kategori. Kopi (5): Kopi Hitam Original (Panas/Dingin; Kecil/Besar), Kopi Susu (Panas/Dingin; Kecil/Besar), Kopi Es, Kopi Susu Es, dan Kopi Telur (1, 2, atau 3 Telur). Teh (4): Teh (Panas/Dingin; Kecil/Besar), Teh Susu (Panas/Dingin; Kecil/Besar), Es Lemon Tea, dan Ci Wa Cing. Milo (2): Milo (Panas/Dingin; Kecil/Besar) dan Es Melon You C. Jeruk (2): Es Jeruk dan Jeruk Hangat. Makanan (8): Roti Bakar Srikaya, Roti Telur, Telur ½ Matang, Siomay (Rebus/Goreng), Pisang Goreng, Pisang Keju, Tahu Bakso, dan Singkong Goreng.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 634,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Daftar menu Starbud terdiri dari 21 menu utama dalam 5 kategori. Kopi (5): Kopi Hitam Original (Panas/Dingin; Kecil/Besar), Kopi Susu (Panas/Dingin; Kecil/Besar), Kopi Es, Kopi Susu Es, dan Kopi Telur (1, 2, atau 3 Telur). Teh (4): Teh (Panas/Dingin; Kecil/Besar), Teh Susu (Panas/Dingin; Kecil/Besar), Es Lemon Tea, dan Ci Wa Cing. Milo (2): Milo (Panas/Dingin; Kecil/Besar) dan Es Melon You C. Jeruk (2): Es Jeruk dan Jeruk Hangat. Makanan (8): Roti Bakar Srikaya, Roti Telur, Telur ½ Matang, Siomay (Rebus/Goreng), Pisang Goreng, Pisang Keju, Tahu Bakso, dan Singkong Goreng.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 635,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Daftar menu Starbud terdiri dari 21 menu utama dalam 5 kategori. Kopi (5): Kopi Hitam Original (Panas/Dingin; Kecil/Besar), Kopi Susu (Panas/Dingin; Kecil/Besar), Kopi Es, Kopi Susu Es, dan Kopi Telur (1, 2, atau 3 Telur). Teh (4): Teh (Panas/Dingin; Kecil/Besar), Teh Susu (Panas/Dingin; Kecil/Besar), Es Lemon Tea, dan Ci Wa Cing. Milo (2): Milo (Panas/Dingin; Kecil/Besar) dan Es Melon You C. Jeruk (2): Es Jeruk dan Jeruk Hangat. Makanan (8): Roti Bakar Srikaya, Roti Telur, Telur ½ Matang, Siomay (Rebus/Goreng), Pisang Goreng, Pisang Keju, Tahu Bakso, dan Singkong Goreng.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 636,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Daftar menu Starbud terdiri dari 21 menu utama dalam 5 kategori. Kopi (5): Kopi Hitam Original (Panas/Dingin; Kecil/Besar), Kopi Susu (Panas/Dingin; Kecil/Besar), Kopi Es, Kopi Susu Es, dan Kopi Telur (1, 2, atau 3 Telur). Teh (4): Teh (Panas/Dingin; Kecil/Besar), Teh Susu (Panas/Dingin; Kecil/Besar), Es Lemon Tea, dan Ci Wa Cing. Milo (2): Milo (Panas/Dingin; Kecil/Besar) dan Es Melon You C. Jeruk (2): Es Jeruk dan Jeruk Hangat. Makanan (8): Roti Bakar Srikaya, Roti Telur, Telur ½ Matang, Siomay (Rebus/Goreng), Pisang Goreng, Pisang Keju, Tahu Bakso, dan Singkong Goreng.",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 785,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berlokasi di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 786,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berlokasi di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 787,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berlokasi di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 788,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berlokasi di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 789,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Lokasi yang diinformasikan adalah kawasan Citra Niaga; alamat jalan dan pin peta perlu dikonfirmasi melalui kanal resmi.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 790,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Lokasi yang diinformasikan adalah kawasan Citra Niaga; alamat jalan dan pin peta perlu dikonfirmasi melalui kanal resmi.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 791,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Lokasi yang diinformasikan adalah kawasan Citra Niaga; alamat jalan dan pin peta perlu dikonfirmasi melalui kanal resmi.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 792,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Lokasi yang diinformasikan adalah kawasan Citra Niaga; alamat jalan dan pin peta perlu dikonfirmasi melalui kanal resmi.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 813,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Untuk titik lokasi yang akurat, cari kanal resmi Starbud atau konfirmasi langsung; informasi lokasi yang tersedia menyebut kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 814,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Untuk titik lokasi yang akurat, cari kanal resmi Starbud atau konfirmasi langsung; informasi lokasi yang tersedia menyebut kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 815,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Untuk titik lokasi yang akurat, cari kanal resmi Starbud atau konfirmasi langsung; informasi lokasi yang tersedia menyebut kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 816,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Untuk titik lokasi yang akurat, cari kanal resmi Starbud atau konfirmasi langsung; informasi lokasi yang tersedia menyebut kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 929,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 930,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 931,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 932,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Starbud berada di kawasan Citra Niaga.",
+      "new": "Starbud berlokasi di Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242 (kawasan Citra Niaga). Buka setiap hari pukul 06.00 - 17.00 WITA.",
+      "reason": "Sinkronisasi alamat resmi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1085,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Sistem reservasi belum dikonfirmasi; silakan hubungi Starbud secara langsung.",
+      "new": "Ya, Starbud menerima reservasi. Untuk pemesanan tempat atau reservasi, silakan hubungi atau konfirmasi langsung ke pihak Starbud.",
+      "reason": "Sinkronisasi kebijakan reservasi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1086,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Sistem reservasi belum dikonfirmasi; silakan hubungi Starbud secara langsung.",
+      "new": "Ya, Starbud menerima reservasi. Untuk pemesanan tempat atau reservasi, silakan hubungi atau konfirmasi langsung ke pihak Starbud.",
+      "reason": "Sinkronisasi kebijakan reservasi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1087,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Sistem reservasi belum dikonfirmasi; silakan hubungi Starbud secara langsung.",
+      "new": "Ya, Starbud menerima reservasi. Untuk pemesanan tempat atau reservasi, silakan hubungi atau konfirmasi langsung ke pihak Starbud.",
+      "reason": "Sinkronisasi kebijakan reservasi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1088,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Sistem reservasi belum dikonfirmasi; silakan hubungi Starbud secara langsung.",
+      "new": "Ya, Starbud menerima reservasi. Untuk pemesanan tempat atau reservasi, silakan hubungi atau konfirmasi langsung ke pihak Starbud.",
+      "reason": "Sinkronisasi kebijakan reservasi dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1089,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi layanan bungkus atau take-away belum dikonfirmasi secara spesifik.",
+      "new": "Bisa. Starbud melayani pesanan untuk dibawa pulang (takeaway / dibungkus) maupun makan di tempat (dine-in) dan pesan antar.",
+      "reason": "Sinkronisasi layanan takeaway/dibungkus dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1090,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi layanan bungkus atau take-away belum dikonfirmasi secara spesifik.",
+      "new": "Bisa. Starbud melayani pesanan untuk dibawa pulang (takeaway / dibungkus) maupun makan di tempat (dine-in) dan pesan antar.",
+      "reason": "Sinkronisasi layanan takeaway/dibungkus dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1091,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi layanan bungkus atau take-away belum dikonfirmasi secara spesifik.",
+      "new": "Bisa. Starbud melayani pesanan untuk dibawa pulang (takeaway / dibungkus) maupun makan di tempat (dine-in) dan pesan antar.",
+      "reason": "Sinkronisasi layanan takeaway/dibungkus dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1092,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi layanan bungkus atau take-away belum dikonfirmasi secara spesifik.",
+      "new": "Bisa. Starbud melayani pesanan untuk dibawa pulang (takeaway / dibungkus) maupun makan di tempat (dine-in) dan pesan antar.",
+      "reason": "Sinkronisasi layanan takeaway/dibungkus dari Profil_dan_FAQ_Starbud"
+    },
+    {
+      "id": 1093,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Ketersediaan QRIS belum dikonfirmasi dalam data FAQ.",
+      "new": "Bisa. Starbud menerima pembayaran melalui QRIS, Debit, Transfer, dan Tunai.",
+      "reason": "Sinkronisasi metode pembayaran (QRIS, Debit, Transfer, Tunai)"
+    },
+    {
+      "id": 1094,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Ketersediaan QRIS belum dikonfirmasi dalam data FAQ.",
+      "new": "Bisa. Starbud menerima pembayaran melalui QRIS, Debit, Transfer, dan Tunai.",
+      "reason": "Sinkronisasi metode pembayaran (QRIS, Debit, Transfer, Tunai)"
+    },
+    {
+      "id": 1095,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Ketersediaan QRIS belum dikonfirmasi dalam data FAQ.",
+      "new": "Bisa. Starbud menerima pembayaran melalui QRIS, Debit, Transfer, dan Tunai.",
+      "reason": "Sinkronisasi metode pembayaran (QRIS, Debit, Transfer, Tunai)"
+    },
+    {
+      "id": 1096,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Ketersediaan QRIS belum dikonfirmasi dalam data FAQ.",
+      "new": "Bisa. Starbud menerima pembayaran melalui QRIS, Debit, Transfer, dan Tunai.",
+      "reason": "Sinkronisasi metode pembayaran (QRIS, Debit, Transfer, Tunai)"
+    },
+    {
+      "id": 1151,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Menu Starbud berjumlah 21 menu dalam 5 kategori: Kopi (Kopi Hitam Original, Kopi Susu, Kopi Es, Kopi Susu Es, Kopi Telur), Teh (Teh, Teh Susu, Es Lemon Tea, Ci Wa Cing), Milo (Milo, Es Melon You C), Jeruk (Es Jeruk, Jeruk Hangat), serta Makanan (Roti Bakar Srikaya, Roti Telur, Telur ½ Matang, Siomay, Pisang Goreng, Pisang Keju, Tahu Bakso, dan Singkong Goreng).",
+      "new": "Katalog resmi Starbud terdiri dari 33 varian produk dalam 5 kategori (kisaran harga Rp10.000-Rp36.000). 1) Kopi: Kopi Hitam Ori (Kecil Rp20.000, Besar/Es Rp22.000), Kopi Susu (Kecil Rp23.000, Besar/Es Rp25.000), dan Kopi Telur (1 Telur Rp30.000, 2 Telur Rp33.000, 3 Telur Rp36.000). 2) Teh: Teh Panas (Kecil Rp10.000, Besar Rp12.000), Teh Es (Rp12.000), Teh Susu (Kecil Rp17.000, Besar/Es Rp19.000), Lemon Tea Es (Rp15.000), dan Ci Wa Cing (Rp15.000). 3) Milo: Milo Panas (Kecil Rp15.000, Besar Rp17.000), Milo Es (Rp17.000), dan Es Melon You C (Rp17.000). 4) Jeruk: Es Jeruk (Rp15.000) dan Jeruk Hangat (Rp13.000). 5) Makanan: Telur 1/2 Matang (Rp10.000), Roti Bakar Srikaya (Rp18.000), Roti Telur (Rp18.000), Siomay Rebus/Goreng (Rp20.000), Tahu Bakso (Rp20.000), Pisang Goreng (Rp22.000), Singkong Goreng (Rp22.000), Pisang Keju (Rp25.000), dan Pempek (Rp25.000).",
+      "reason": "Pembaruan jumlah menu (33 varian produk resmi) & penambahan Pempek"
+    },
+    {
+      "id": 1172,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Metode pembayaran yang tersedia di kedai dapat ditanyakan langsung kepada staf Starbud saat melakukan pemesanan.",
+      "new": "Bisa. Starbud menerima pembayaran melalui QRIS, Debit, Transfer, dan Tunai.",
+      "reason": "Sinkronisasi metode pembayaran (QRIS, Debit, Transfer, Tunai)"
+    },
+    {
+      "id": 1173,
+      "action": "updated",
+      "field": "Jawaban",
+      "old": "Informasi mengenai layanan pesan antar aplikasi online belum tercatat. Pemesanan dapat dilakukan langsung di kedai Starbud kawasan Citra Niaga.",
+      "new": "Starbud menyediakan layanan pesan antar (delivery), dine-in, dan takeaway. Namun ketersediaan spesifik di aplikasi GoFood atau GrabFood belum tercatat di data kami.",
+      "reason": "Menyelaraskan layanan pesan antar sambil jujur soal GoFood/GrabFood"
+    },
+    {
+      "id": 1261,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Apakah ada promo di Starbud?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1262,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Ada promo atau diskon nggak sekarang?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1263,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Diskonnya berapa persen?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1264,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "promo",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1265,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "diskon",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1266,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Bisa pesan antar?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1267,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Apakah Starbud menerima delivery?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1268,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "delivery",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1269,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "pesan antar",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1270,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Bisa bayar pakai QRIS?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1271,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Bisa menggunakan debit?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1272,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Pembayaran apa saja yang tersedia?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1273,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "qris",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1274,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "pembayaran",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1275,
+      "action": "added",
+      "kategori": "Lokasi dan Jam Operasional",
+      "pertanyaan": "lokasi",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1276,
+      "action": "added",
+      "kategori": "Lokasi dan Jam Operasional",
+      "pertanyaan": "alamat",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1277,
+      "action": "added",
+      "kategori": "Fasilitas dan Kenyamanan",
+      "pertanyaan": "wifi",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1278,
+      "action": "added",
+      "kategori": "Fasilitas dan Kenyamanan",
+      "pertanyaan": "internet",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1279,
+      "action": "added",
+      "kategori": "Daftar dan Kategori Menu",
+      "pertanyaan": "menu",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1280,
+      "action": "added",
+      "kategori": "Informasi Menu Makanan",
+      "pertanyaan": "makanan",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1281,
+      "action": "added",
+      "kategori": "Daftar dan Kategori Menu",
+      "pertanyaan": "minuman",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1282,
+      "action": "added",
+      "kategori": "Percakapan dan Bantuan Chatbot",
+      "pertanyaan": "hai",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1283,
+      "action": "added",
+      "kategori": "Percakapan dan Bantuan Chatbot",
+      "pertanyaan": "hi",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1284,
+      "action": "added",
+      "kategori": "Percakapan dan Bantuan Chatbot",
+      "pertanyaan": "hey",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1285,
+      "action": "added",
+      "kategori": "Percakapan dan Bantuan Chatbot",
+      "pertanyaan": "p",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1286,
+      "action": "added",
+      "kategori": "Lokasi dan Jam Operasional",
+      "pertanyaan": "Kapan waktu paling ramai dan waktu santai di Starbud?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1287,
+      "action": "added",
+      "kategori": "Pemesanan dan Layanan",
+      "pertanyaan": "Catatan pesanan apa saja yang bisa diminta?",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1288,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Pesanan kopi saya datangnya lama banget",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1289,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Kopi susu yang saya pesan terlalu manis dan kurang panas",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1290,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Wi-Fi di kedai hari ini lambat dan putus-putus",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1291,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Meja di sebelah kotor dan belum dibersihkan",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1292,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Saya salah dapat pesanan, pesan Kopi Susu Es tapi dikasih panas",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1293,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Pelayanannya kurang ramah dan antreannya membingungkan",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1294,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Colokan di dekat meja saya tidak berfungsi",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1295,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Pisang gorengnya sudah dingin waktu disajikan",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1296,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Harga di struk terasa beda dengan perkiraan saya",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1297,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Saya kecewa pesanan takeaway saya tumpah di jalan",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1298,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Kopi hitam yang saya pesan rasanya terlalu pahit dan agak gosong",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1299,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Minuman teh es saya kurang dingin karena es batunya sedikit sekali",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1300,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Roti bakar srikaya yang saya terima agak gosong pinggirannya",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1301,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Siomay gorengnya terasa masih agak dingin di bagian dalam",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1302,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Saya sudah menunggu hampir setengah jam tapi pesanan belum keluar",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1303,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Pesanan pesan antar saya datang terlambat dari perkiraan",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1304,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Meja dan kursi di area dalam terasa lengket dan kurang rapi",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1305,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Toilet di kedai tadi airnya sempat habis dan lantainya basah",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1306,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Tempat parkir agak semrawut saat jam ramai pagi tadi",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1307,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Mesin QRIS sempat error waktu saya mau bayar tadi",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1308,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Saya mau komplain tentang pelayanan kasir yang kurang responsif",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1309,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Milo es yang dibungkus rasanya terlalu encer",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1310,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Suasana di dekat meja kasir agak bising sehingga susah fokus kerja",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1311,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Saya pesan tanpa gula tapi minuman yang datang masih manis sekali",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1312,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Kemasan tahu bakso bocor dan sambalnya berantakan",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1313,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Aplikasi atau website susah dibuka saat mau lihat menu",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1314,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Kopi telur yang disajikan baunya masih agak amis",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1315,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Pesan sambal dipisah tapi malah dicampur langsung ke singkong goreng",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1316,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Ada kendala saat saya melakukan reservasi tempat kemarin",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1317,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Minuman jeruk hangatnya terlalu asam bagi saya",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1318,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Saya kecewa karena menu favorit saya sudah habis padahal baru siang",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1319,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Wifi putus nyambung terus waktu saya lagi meeting online",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1320,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Lapor kak, pempek yang saya pesan porsinya terasa kurang hangat",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    },
+    {
+      "id": 1321,
+      "action": "added",
+      "kategori": "Keluhan dan Masukan",
+      "pertanyaan": "Ada keluhan nih, staf lupa kasih sedotan untuk pesanan bawa pulang",
+      "reason": "Penambahan data terverifikasi (promo/pembayaran/delivery/keyword/keluhan)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "selected_model": "Tuned LogReg (GridSearchCV)",
+  "best_params": {
+    "clf__C": "2.0",
+    "clf__class_weight": "balanced",
+    "vec__char__min_df": "1",
+    "vec__word__ngram_range": "(1, 2)"
+  },
+  "cv_macro_f1": 0.638
+}
