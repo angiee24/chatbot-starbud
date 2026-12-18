@@ -1,6 +1,3 @@
-Ini teks README-nya, tinggal copy-paste:
-
-```markdown
 # Starbud AI — Chatbot, Intent, Sentiment & RAG
 
 Sistem AI untuk UMKM **Kedai Kopi Starbud** (Samarinda, Kalimantan Timur) berbasis **FastAPI**, **Local Open-Source LLM (`Qwen/Qwen2.5-1.5B-Instruct`)**, **Hybrid RAG (FAISS + `intfloat/multilingual-e5-small` + TF-IDF)**, **Intent Classification**, dan **Sentiment Analysis**.
