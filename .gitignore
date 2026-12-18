@@ -11,3 +11,4 @@ htmlcov/
 models/hf_cache/
 data/external/*.arrow
 data/external/cache/
+ai-generate-ide-konten/
