@@ -1,19 +1,17 @@
-# Starbud AI
+Ini teks README-nya, tinggal copy-paste:
 
-Sistem AI untuk UMKM **Kedai Kopi Starbud** (Samarinda, Kalimantan Timur) yang terdiri dari dua layanan REST API berbasis FastAPI:
+```markdown
+# Starbud AI — Chatbot, Intent, Sentiment & RAG
 
-1. **Chatbot, Intent, Sentiment & RAG API** (`src/api/app.py`, `api_chatbot.py`) — menggunakan **Local Open-Source LLM (`Qwen/Qwen2.5-1.5B-Instruct`)**, **Hybrid RAG (FAISS + `intfloat/multilingual-e5-small` + TF-IDF)**, **Intent Classification**, dan **Sentiment Analysis**.
-2. **AI Generate Ide Konten API** (`ai-generate-ide-konten/app/main.py`) — menggunakan **Gemini Multimodal (`gemini-3.5-flash-lite`)** untuk menghasilkan caption dan ide konten promosi dari foto produk.
+Sistem AI untuk UMKM **Kedai Kopi Starbud** (Samarinda, Kalimantan Timur) berbasis **FastAPI**, **Local Open-Source LLM (`Qwen/Qwen2.5-1.5B-Instruct`)**, **Hybrid RAG (FAISS + `intfloat/multilingual-e5-small` + TF-IDF)**, **Intent Classification**, dan **Sentiment Analysis**.
 
-> **Google Colab Notebooks:**
-> - Chatbot, Intent, Sentiment & RAG: [Colab Chatbot Starbud](https://colab.research.google.com/drive/1CczcE4s3q78Td5ACDCa6jSDeZRcUXhc1#scrollTo=jZL-uY51CrFe) (file lokal: [Chatbot_Starbud (4).ipynb](Chatbot_Starbud%20(4).ipynb))
-> - AI Generate Ide Konten: [Colab Generate Ide Konten](https://colab.research.google.com/drive/1z2aAYrFvZEPln98IKlA8pk5DT01o3M5d#scrollTo=WqlvsL3RSnGT)
+> **Google Colab Notebook:** [Colab Chatbot Starbud](https://colab.research.google.com/drive/1CczcE4s3q78Td5ACDCa6jSDeZRcUXhc1#scrollTo=jZL-uY51CrFe) (file lokal: [Chatbot_Starbud (4).ipynb](Chatbot_Starbud%20(4).ipynb))
 
 ---
 
 ## Ringkasan Masalah & Solusi
 
-- **Masalah UMKM**: Pertanyaan pelanggan yang berulang (menu, harga, varian, alamat, jam buka, Wi-Fi/colokan, metode pembayaran, pesan antar, promo diskon 10%), inkonsistensi data QA lama dengan profil resmi kedai, serta kebutuhan membuat konten promosi secara cepat.
+- **Masalah UMKM**: Pertanyaan pelanggan yang berulang (menu, harga, varian, alamat, jam buka, Wi-Fi/colokan, metode pembayaran, pesan antar, promo diskon 10%) serta inkonsistensi data QA lama dengan profil resmi kedai.
 - **Ruang Lingkup Data**: Profil resmi kedai (pemilik Budy Rustan, IG `@star.budcoffe`, rating 4,7/5), alamat (`Jl. Niaga Utara, Pelabuhan, Kec. Samarinda Kota, Kota Samarinda, Kalimantan Timur 75242`), jam buka (`06.00 - 17.00 WITA`), 33 varian produk (`Rp10.000 - Rp36.000`), fasilitas, layanan, pembayaran (`QRIS`, `Debit`, `Transfer`, `Tunai`), pesan antar/takeaway, dan promo diskon 10%.
 - **Batasan**: Chatbot tidak memproses transaksi pembayaran/reservasi otomatis, tidak mengecek stok harian real-time, dan tidak mengarang syarat promo atau layanan yang tidak ada di data resmi.
 
@@ -37,9 +35,7 @@ User / Web / Telegram / WhatsApp
         │                                  └── Grounding Validator
         │
         ├──► /api/v1/intent ────► LinearSVC (TF-IDF char+word)
-        ├──► /api/v1/sentiment ─► LinearSVC (IndoNLU SmSA)
-        └──► /api/v1/content-ideas/generate (ai-generate-ide-konten)
-                                 └── Gemini Multimodal (gemini-3.5-flash-lite)
+        └──► /api/v1/sentiment ─► LinearSVC (IndoNLU SmSA)
 ```
 
 ---
@@ -79,7 +75,6 @@ Kelas: `informasi_bisnis`, `produk_menu`, `pemesanan_layanan`, `keluhan_masukan`
 
 ## Daftar Endpoint API
 
-### A. Chatbot, Intent & Sentiment API (`d:\chatbot-starbud`)
 | Method | Endpoint | Fungsi |
 |---|---|---|
 | `GET` | `/health` | Status server & kesiapan model |
@@ -92,17 +87,10 @@ Kelas: `informasi_bisnis`, `produk_menu`, `pemesanan_layanan`, `keluhan_masukan`
 | `POST` | `/api/v1/webhook/telegram` | Webhook integrasi Bot Telegram |
 | `GET`/`POST` | `/api/v1/webhook/whatsapp` | Verifikasi & webhook WhatsApp Cloud API |
 
-### B. AI Generate Ide Konten API (`d:\chatbot-starbud\ai-generate-ide-konten`)
-| Method | Endpoint | Fungsi |
-|---|---|---|
-| `GET` | `/health` | Status layanan & konfigurasi `GEMINI_API_KEY` |
-| `POST` | `/api/v1/content-ideas/generate` | Upload gambar produk (`multipart/form-data`, field `image`) untuk generate caption/ide konten via `gemini-3.5-flash-lite` |
-
 ---
 
 ## Cara Menjalankan
 
-### 1. Chatbot & NLP API
 ```powershell
 cd d:\chatbot-starbud
 pip install -r requirements.txt
@@ -114,15 +102,6 @@ python -m pytest -v
 uvicorn src.api.app:app --host 0.0.0.0 --port 8000
 ```
 Dokumentasi Swagger UI: `http://127.0.0.1:8000/docs`
-
-### 2. AI Generate Ide Konten API
-```powershell
-cd d:\chatbot-starbud\ai-generate-ide-konten
-pip install -r requirements.txt
-# Pastikan GEMINI_API_KEY sudah diisi di file .env
-uvicorn app.main:app --host 0.0.0.0 --port 8001 --reload
-```
-Dokumentasi Swagger UI: `http://127.0.0.1:8001/docs`
 
 ---
 
@@ -137,3 +116,4 @@ Dokumentasi Swagger UI: `http://127.0.0.1:8001/docs`
 - **Multilingual E5** — Wang et al. (2024), MIT License.
 - **Qwen2.5-1.5B-Instruct** — Qwen Team (2024), Apache 2.0 License.
 - **FAISS** — Meta AI, MIT License.
+```
